@@ -51,7 +51,7 @@ ruby substring.rb
 Using the inputs:
 
 ```ruby
-dictionary = ["below", "low"]
+dictionary = ["below","down","go","going","horn","how","howdy","it","i","low","own","part","partner","sit"]
 string = "below"
 ```
 
