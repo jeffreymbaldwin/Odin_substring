@@ -1,4 +1,4 @@
-dictionary = ["baby", "babyboy", "ba", "by"]
+dictionary = ["below","down","go","going","horn","how","howdy","it","i","low","own","part","partner","sit"]
 
 def substrings(word, dictionary)
     empty_hash = {}
@@ -13,4 +13,4 @@ def substrings(word, dictionary)
 end
 
 
-p substrings("Babyby", dictionary) 
+p substrings("below", dictionary) 
